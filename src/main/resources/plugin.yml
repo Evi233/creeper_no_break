@@ -1,0 +1,18 @@
+name: CreeperNoBreak
+main: cn.evi233.creepernobreak.CreeperNoBreak
+version: '1.0.0'
+api-version: '1.21'
+author: Evi233
+description: 防止苦力怕破坏地形的Paper插件
+website: https://github.com/Evi233/creeper_no_break
+
+commands:
+  creepernobreak:
+    description: 插件主命令
+    usage: /creepernobreak
+    aliases: [cnb]
+
+permissions:
+  creepernobreak.admin:
+    description: 插件管理权限
+    default: op
